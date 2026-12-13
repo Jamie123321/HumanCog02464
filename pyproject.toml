@@ -1,0 +1,18 @@
+[project]
+name = "02464_Human_cog"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "requests",
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "scipy>=1.18.1",
+    "pyqt6>=6.11.0",
+    "scikit-learn>=1.9.1",
+    "seaborn>=0.13.2",
+    "mne>=1.13.2",
+    "tqdm>=4.70.1",
+    "plotly>=7.2.0",
+    "nbformat>=5.11.1",
+]
