@@ -15,4 +15,6 @@ dependencies = [
     "tqdm>=4.70.1",
     "plotly>=7.2.0",
     "nbformat>=5.11.1",
+    "ptitprince>=0.3.1",
+    "statsmodels>=0.15.0",
 ]
